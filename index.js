@@ -67,7 +67,7 @@ async function run() {
         const captureJobDurations = core.getInput('capture-job-durations') === 'true'
         const githubToken = core.getInput('github-token')
         const runner = core.getInput('runner')
-        const captureActor = core.getInput('capture-actor') !== 'false'
+        const captureActor = core.getInput('capture-actor').toLowerCase() !== 'false'
         const statusJob = core.getInput('status-job')
         const annotation = core.getInput('annotation')
         const annotationScope = core.getInput('annotation-scope')
